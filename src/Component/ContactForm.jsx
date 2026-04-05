@@ -93,7 +93,8 @@ export const Contact=()=>{
                  <div>
 
                 <label className='block text-sm font-medium'>Email</label>
-                <input placeholder='Your@example.com' value={email} onChange={(e)=>setEmail(e.target.value)}  type='text' className='w-full p-3 rounded-lg bg-slate-700
+                <input placeholder='Your@example.com' value={email} onChange={(e)=>setEmail(e.target.value)}  type='text'
+                 className='w-full p-3 rounded-lg bg-slate-700
                  border border-slate-600 text-white focus:outline-none focus:ring-2 focus:ring-indigo-500'/>
                  </div>
                  

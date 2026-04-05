@@ -8,15 +8,15 @@ export const Hero=()=>{
     return (
         
 
-        <section className="bg-slate-950 font-poppin font-bold  mt-12" >
+        <section className="bg-slate-950 font-sans font-bold  mt-12" >
             <div  className="max-w-7xl mx-auto px-6 lg:px-8 py-20 flex flex-col lg:flex-row items-center gap-12">
                 
                 <div className='flex-1 text-center lg:text-left text-slate-200 text-4xl space-y-2.5 mt-14'>
 
-                    <h1 className='text-3xl md:text-4xl lg:text-5xl  font-semibold space-y-2.5'>
-                       Your success is our priority -let's elevate <br/>
-                       <span className='text-blue-500 mt-7'>Your online presence together</span> 
-                       <p className='text-slate-300 text-lg mt-6'>We create modern websites & digital marketing campaigns to help your business
+                    <h1 className='text-4xl md:text-4xl lg:text-5xl  font-bold space-y-9'>
+                       Your success is our priority let's elevate <br/>
+                       <span className='text-blue-500 mt-9 '>Your online presence together</span> 
+                       <p className='text-slate-300 text-xl md:text-xl font-medium mt-6 '>We create modern websites & digital marketing campaigns to help your business
                         reach the right audience and grow fast
                          </p>
 
